@@ -20,6 +20,14 @@ for f in VisionPsy2-850M-q4_k_m-imat.gguf mmproj-VisionPsy2-850M-q8.gguf; do
     curl -sL -o "models/$f" "https://huggingface.co/qvac/VisionPsy2-850M-GGUF/resolve/main/$f"
   fi
 done
-python3 -m pip install -q -r requirements.txt
+if python3 -c "import PIL, numpy" 2>/dev/null; then
+  echo "Pillow and NumPy are already installed."
+elif python3 -m pip --version >/dev/null 2>&1; then
+  python3 -m pip install -q -r requirements.txt
+elif command -v uv >/dev/null 2>&1; then
+  uv pip install --system -r requirements.txt || uv pip install -r requirements.txt
+else
+  echo "Install Pillow and NumPy, for example: pip install -r requirements.txt"
+fi
 echo "Optional, for spoken readings: install espeak-ng (for example: sudo apt-get install espeak-ng)"
 echo "Setup done. Try: python3 -m seeforme.agent examples/01_medicine_label.png"

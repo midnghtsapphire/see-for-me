@@ -9,3 +9,5 @@ All notable changes to this project are recorded here.
 - Added six synthetic example photos in `examples/` and recorded results in `results/` and `results/RESULTS.md`.
 - Added setup, batch-run, results and demo-video scripts, plus checks in `tests/`.
 - Added README, Apache 2.0 LICENSE, `Library/` with hackathon rules notes, demo script and a 78-second demo video.
+
+- Fixed `scripts/setup.sh` so it no longer stops on systems where `python3 -m pip` is missing. It now skips installation when Pillow and NumPy are already present, and otherwise uses pip or uv.

@@ -11,3 +11,10 @@ Append-only record of changes to this repository.
 - Files: README.md, LICENSE, CHANGELOG.md, LEDGER.md, .gitignore, requirements.txt, seeforme/, examples/, results/, scripts/, tests/, docs/, Library/.
 - Checks: python3 -m unittest discover -s tests: 6 tests passed. No secrets, keys or personal data are stored. Example images are synthetic.
 - Next: During the hackathon week (11 to 17 January 2027), improve the prototype, re-run results, upload the demo video to a public link, and submit on DoraHacks.
+
+## 2026-12-28 - Setup script fix
+
+- What: Changed `scripts/setup.sh` dependency step.
+- Why: A fresh clone test ran `./scripts/setup.sh`; the llama.cpp binaries and VisionPsy2 GGUF files downloaded, but the script ended with "No module named pip" on this machine, where Python has no pip module.
+- How: If Pillow and NumPy already import, the step is skipped. Otherwise it uses `python3 -m pip` if available, then `uv`, and otherwise prints an install hint.
+- Checks: Re-ran `./scripts/setup.sh` in the fresh clone; it finished and printed the setup-done message. The agent then read `examples/03_blurry_cropped_bill.png` and warned that text runs off the edge. Unit tests: 6 passed.
