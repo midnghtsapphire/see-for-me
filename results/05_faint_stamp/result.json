@@ -1,0 +1,57 @@
+{
+  "image": "05_faint_stamp.png",
+  "model": "qvac/VisionPsy2-850M-GGUF",
+  "model_files": [
+    "VisionPsy2-850M-q4_k_m-imat.gguf",
+    "mmproj-VisionPsy2-850M-q8.gguf"
+  ],
+  "runtime": "llama.cpp b11938 llama-mtmd-cli, CPU, greedy decoding (--temp 0), non-thinking mode (--jinja)",
+  "prompt": "Read all the text in this image exactly as written, line by line. If any part is blurry, cut off, or unreadable, say so.",
+  "quality": {
+    "width": 800,
+    "height": 500,
+    "mean_brightness": 203.0,
+    "contrast_std": 6.0,
+    "sharpness": 1.2,
+    "background_level": 204.0,
+    "content_bbox": [
+      27,
+      64,
+      287,
+      324
+    ],
+    "content_fraction": 0.169,
+    "ink_touches_edge": {
+      "left": false,
+      "right": false,
+      "top": false,
+      "bottom": false
+    },
+    "side_edge_ink_runs": [
+      0,
+      0
+    ],
+    "flags": [
+      "low_contrast",
+      "blurry_or_soft",
+      "very_degraded",
+      "small_text_in_large_frame"
+    ]
+  },
+  "enhancement_steps": [
+    "cropped to the text area",
+    "boosted contrast",
+    "enlarged 3x",
+    "sharpened"
+  ],
+  "original_model_answer": "Best before\n14/03/27\nLot 7B-2291",
+  "enhanced_model_answer": "Best before\n14/03/27\nLot 7B-2291",
+  "agreement": 1.0,
+  "final_text": "Best before\n14/03/27\nLot 7B-2291",
+  "corrections": [],
+  "warnings": [
+    "The photo is very blurry or faint. Small print may be unreadable; a closer, sharper photo would help."
+  ],
+  "audio": "/workspace/contest-entries-2026/visionpsy/repo/results/05_faint_stamp/reading.wav",
+  "seconds": 92.8
+}

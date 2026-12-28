@@ -1,0 +1,45 @@
+{
+  "image": "01_medicine_label.png",
+  "model": "qvac/VisionPsy2-850M-GGUF",
+  "model_files": [
+    "VisionPsy2-850M-q4_k_m-imat.gguf",
+    "mmproj-VisionPsy2-850M-q8.gguf"
+  ],
+  "runtime": "llama.cpp b11938 llama-mtmd-cli, CPU, greedy decoding (--temp 0), non-thinking mode (--jinja)",
+  "prompt": "Read all the text in this image exactly as written, line by line. If any part is blurry, cut off, or unreadable, say so.",
+  "quality": {
+    "width": 900,
+    "height": 600,
+    "mean_brightness": 212.4,
+    "contrast_std": 83.0,
+    "sharpness": 2118.1,
+    "background_level": 255.0,
+    "content_bbox": [
+      0,
+      0,
+      900,
+      502
+    ],
+    "content_fraction": 0.837,
+    "ink_touches_edge": {
+      "left": true,
+      "right": true,
+      "top": true,
+      "bottom": false
+    },
+    "side_edge_ink_runs": [
+      111,
+      111
+    ],
+    "flags": []
+  },
+  "enhancement_steps": [],
+  "original_model_answer": "SUNRIDGE PHARMACY\n\nAmoxicillin 500 mg capsules\nTake 1 capsule 3 times a day\nwith or without food.\nQty: 21 capsules\nExpires: 08/2027\nKeep out of reach of children.",
+  "enhanced_model_answer": null,
+  "agreement": null,
+  "final_text": "SUNRIDGE PHARMACY\n\nAmoxicillin 500 mg capsules\nTake 1 capsule 3 times a day\nwith or without food.\nQty: 21 capsules\nExpires: 08/2027\nKeep out of reach of children.",
+  "corrections": [],
+  "warnings": [],
+  "audio": "/workspace/contest-entries-2026/visionpsy/repo/results/01_medicine_label/reading.wav",
+  "seconds": 16.4
+}

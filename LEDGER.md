@@ -1,0 +1,13 @@
+# Ledger
+
+Append-only record of changes to this repository.
+
+## 2026-12-28 - Prototype created
+
+- What: Built "See For Me", a low-vision reading assistant that uses QVAC VisionPsy2-850M (GGUF, Q4_K_M) through llama.cpp b11938 on CPU.
+- Why: Entry for the VisionPsy Hackathon: Build Agents That See on DoraHacks, Everyday apps track. Submissions open 2027-01-11 12:00 UTC and close 2027-01-17 16:00 UTC.
+- How: The agent checks the photo with pixel measurements, asks VisionPsy2 to read it, and when the photo is dark, low contrast, blurry, tiny or cut off, makes an enhanced copy and asks again. If the two readings disagree, or the photo is cut off or very degraded, the large-print page warns the reader. Output is a white-background, large-text HTML page and an optional spoken WAV from espeak-ng.
+- Results: Clear pharmacy label, dark washer screen, two look-alike bottles and faint date stamp were read correctly. On the blurry bill cut off at the right edge, VisionPsy2 did not flag the cut-off line; the pixel check warned the reader. On the nutrition label too degraded to read, VisionPsy2 produced invented numbers; the two readings disagreed and the reader was warned. Details in results/RESULTS.md.
+- Files: README.md, LICENSE, CHANGELOG.md, LEDGER.md, .gitignore, requirements.txt, seeforme/, examples/, results/, scripts/, tests/, docs/, Library/.
+- Checks: python3 -m unittest discover -s tests: 6 tests passed. No secrets, keys or personal data are stored. Example images are synthetic.
+- Next: During the hackathon week (11 to 17 January 2027), improve the prototype, re-run results, upload the demo video to a public link, and submit on DoraHacks.

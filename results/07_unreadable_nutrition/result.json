@@ -1,0 +1,60 @@
+{
+  "image": "07_unreadable_nutrition.png",
+  "model": "qvac/VisionPsy2-850M-GGUF",
+  "model_files": [
+    "VisionPsy2-850M-q4_k_m-imat.gguf",
+    "mmproj-VisionPsy2-850M-q8.gguf"
+  ],
+  "runtime": "llama.cpp b11938 llama-mtmd-cli, CPU, greedy decoding (--temp 0), non-thinking mode (--jinja)",
+  "prompt": "Read all the text in this image exactly as written, line by line. If any part is blurry, cut off, or unreadable, say so.",
+  "quality": {
+    "width": 700,
+    "height": 900,
+    "mean_brightness": 253.8,
+    "contrast_std": 9.3,
+    "sharpness": 2.3,
+    "background_level": 255.0,
+    "content_bbox": [
+      19,
+      21,
+      177,
+      192
+    ],
+    "content_fraction": 0.043,
+    "ink_touches_edge": {
+      "left": false,
+      "right": false,
+      "top": false,
+      "bottom": false
+    },
+    "side_edge_ink_runs": [
+      0,
+      0
+    ],
+    "flags": [
+      "low_contrast",
+      "blurry_or_soft",
+      "very_degraded",
+      "small_text_in_large_frame"
+    ]
+  },
+  "enhancement_steps": [
+    "cropped to the text area",
+    "boosted contrast",
+    "enlarged 4x",
+    "sharpened"
+  ],
+  "original_model_answer": "Nutrition Facts\nhappymyson AHC sup. WHIPL\nCalories: 219\nTotal Fat 0g%\nSodium 130mg%\nTotal Carbohydrate 10%\nBranly Fiber 0g%\nTotal Sugars 1g% 20%\nSugars 1g% 20%\nProtein by\nContains wheat, almonds.",
+  "enhanced_model_answer": "Quintan Pata\ntaring size 1g up 1g/\nCabarino 1g\nTone Fat Up 1g%\nFatum Jelming P%\nTotal Carbohydrates 1g%\nBisary Fiber g/Lig\nTone Sugar Lig\nserved sugars gig 2g%\nProtein g\nContains wheat almonds.",
+  "agreement": 0.613,
+  "final_text": "Nutrition Facts\nhappymyson AHC sup. WHIPL\nCalories: 219\nTotal Fat 0g%\nSodium 130mg%\nTotal Carbohydrate 10%\nBranly Fiber 0g%\nTotal Sugars 1g% 20%\nSugars 1g% 20%\nProtein by\nContains wheat, almonds.",
+  "corrections": [
+    "Kept the reading of the original photo."
+  ],
+  "warnings": [
+    "The two readings of this photo do not match, so some words or numbers may be wrong. Please check against the original or take the photo again.",
+    "The photo is very blurry or faint. Small print may be unreadable; a closer, sharper photo would help."
+  ],
+  "audio": "/workspace/contest-entries-2026/visionpsy/repo/results/07_unreadable_nutrition/reading.wav",
+  "seconds": 178.1
+}

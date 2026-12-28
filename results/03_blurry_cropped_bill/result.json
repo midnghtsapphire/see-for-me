@@ -1,0 +1,54 @@
+{
+  "image": "03_blurry_cropped_bill.png",
+  "model": "qvac/VisionPsy2-850M-GGUF",
+  "model_files": [
+    "VisionPsy2-850M-q4_k_m-imat.gguf",
+    "mmproj-VisionPsy2-850M-q8.gguf"
+  ],
+  "runtime": "llama.cpp b11938 llama-mtmd-cli, CPU, greedy decoding (--temp 0), non-thinking mode (--jinja)",
+  "prompt": "Read all the text in this image exactly as written, line by line. If any part is blurry, cut off, or unreadable, say so.",
+  "quality": {
+    "width": 455,
+    "height": 620,
+    "mean_brightness": 223.5,
+    "contrast_std": 41.7,
+    "sharpness": 39.6,
+    "background_level": 240.0,
+    "content_bbox": [
+      39,
+      36,
+      455,
+      470
+    ],
+    "content_fraction": 0.64,
+    "ink_touches_edge": {
+      "left": false,
+      "right": true,
+      "top": false,
+      "bottom": false
+    },
+    "side_edge_ink_runs": [
+      0,
+      6
+    ],
+    "flags": [
+      "blurry_or_soft",
+      "text_may_be_cut_off_at_side_edge"
+    ]
+  },
+  "enhancement_steps": [
+    "enlarged 2x",
+    "sharpened"
+  ],
+  "original_model_answer": "CITY WATER UTILITY\nBILLING STATEMENT\nAccount: 4471-2093\nAmount due: $86.40\nDue date: January 22, 2027\nPrevious balance: $0.00\nLate fee after due date: $15.0",
+  "enhanced_model_answer": "CITY WATER UTILITY\nBILLING STATEMENT\nAccount: 4471-2093\nAmount due: $86.40\nDue date: January 22, 2027\nPrevious balance: $0.00\nLate fee after due date: $15.0",
+  "agreement": 1.0,
+  "final_text": "CITY WATER UTILITY\nBILLING STATEMENT\nAccount: 4471-2093\nAmount due: $86.40\nDue date: January 22, 2027\nPrevious balance: $0.00\nLate fee after due date: $15.0",
+  "corrections": [],
+  "warnings": [
+    "Some text runs off the edge of the photo, so part of it may be missing.",
+    "The photo is a little blurry."
+  ],
+  "audio": "/workspace/contest-entries-2026/visionpsy/repo/results/03_blurry_cropped_bill/reading.wav",
+  "seconds": 20.4
+}

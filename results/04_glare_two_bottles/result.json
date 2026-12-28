@@ -1,0 +1,51 @@
+{
+  "image": "04_glare_two_bottles.png",
+  "model": "qvac/VisionPsy2-850M-GGUF",
+  "model_files": [
+    "VisionPsy2-850M-q4_k_m-imat.gguf",
+    "mmproj-VisionPsy2-850M-q8.gguf"
+  ],
+  "runtime": "llama.cpp b11938 llama-mtmd-cli, CPU, greedy decoding (--temp 0), non-thinking mode (--jinja)",
+  "prompt": "Read all the text in this image exactly as written, line by line. If any part is blurry, cut off, or unreadable, say so.",
+  "quality": {
+    "width": 1000,
+    "height": 640,
+    "mean_brightness": 238.7,
+    "contrast_std": 33.8,
+    "sharpness": 60.8,
+    "background_level": 255.0,
+    "content_bbox": [
+      59,
+      59,
+      942,
+      602
+    ],
+    "content_fraction": 0.749,
+    "ink_touches_edge": {
+      "left": false,
+      "right": false,
+      "top": false,
+      "bottom": false
+    },
+    "side_edge_ink_runs": [
+      0,
+      0
+    ],
+    "flags": [
+      "blurry_or_soft"
+    ]
+  },
+  "enhancement_steps": [
+    "sharpened"
+  ],
+  "original_model_answer": "Ibuprofen\n200 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours\n\nAcetaminophen\n500 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours",
+  "enhanced_model_answer": "Ibuprofen\n200 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours\n\nAcetaminophen\n500 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours",
+  "agreement": 1.0,
+  "final_text": "Ibuprofen\n200 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours\n\nAcetaminophen\n500 mg\nPain reliever\nTake 1-2 tablets\nevery 6 hours",
+  "corrections": [],
+  "warnings": [
+    "The photo is a little blurry."
+  ],
+  "audio": "/workspace/contest-entries-2026/visionpsy/repo/results/04_glare_two_bottles/reading.wav",
+  "seconds": 77.5
+}
