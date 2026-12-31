@@ -35,3 +35,11 @@ Append-only record of changes to this repository.
 - How: Shortened each narration section and generated a separate HeyGen clip for each section in Audrey Evans's voice. Checked each clip with speech recognition before editing. Included every complete clip, added silence after each section, and used 0.6-second video and audio crossfades only during silence. Held the final card for 3 seconds after the last word and faded out the audio and video.
 - Verified: Duration 54.04 seconds. Full decode succeeded. Checked frames and audio at every transition and during the final 10 seconds.
 - Files: docs/demo-audrey-voice-v2.mp4, docs/demo-audrey-voice-v2.srt, docs/demo-audrey-voice-v2.script.md, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 08:38 MT - Demo video v3 with presenter
+
+- What: Added docs/demo-audrey-voice-v3.mp4 (54.80 seconds, 1920x1080).
+- Why: Audrey Evans asked for the contest videos to have more bang and to put her on camera, using her HeyGen avatar.
+- How: Used one HeyGen avatar video of her digital twin, lip-synced to the previous version's narration audio, with an energetic gesture setting. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the demo. Added a music bed with impact hits at the silent section changes, and kept the previous narration, timing and crossfades unchanged. Extended the ending so it holds for 3 seconds after the last word before the fade.
+- Verified: Full decode succeeded. Speech recognition of the final audio matched the script. The last word ends near 50.8 seconds, the hold lasts about 3.2 seconds, and the fade follows.
+- Files: docs/demo-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
