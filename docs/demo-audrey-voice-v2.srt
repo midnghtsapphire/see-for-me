@@ -1,0 +1,55 @@
+1
+00:00:00,506 --> 00:00:04,090
+See For Me helps people with low vision read everyday text.
+
+2
+00:00:04,090 --> 00:00:07,010
+It runs VisionPsy2 on your own device.
+
+3
+00:00:08,381 --> 00:00:11,155
+This washer screen has small grey text.
+
+4
+00:00:11,155 --> 00:00:12,670
+That makes it hard to read.
+
+5
+00:00:14,019 --> 00:00:17,219
+See For Me reads the photo and shows large text.
+
+6
+00:00:17,219 --> 00:00:19,230
+It also reads the answer aloud.
+
+7
+00:00:20,579 --> 00:00:23,011
+You can ask a question, too.
+
+8
+00:00:23,011 --> 00:00:27,420
+Here, the answer is 47 minutes left, and the door is locked.
+
+9
+00:00:28,739 --> 00:00:32,730
+VisionPsy2 reads this clear pharmacy label correctly.
+
+10
+00:00:34,059 --> 00:00:36,235
+This bill is blurry and cut off.
+
+11
+00:00:36,235 --> 00:00:39,270
+See For Me notices the missing edge and warns you.
+
+12
+00:00:40,619 --> 00:00:43,349
+This nutrition label is too blurry to read.
+
+13
+00:00:43,349 --> 00:00:46,970
+See For Me checks again and warns you if the readings disagree.
+
+14
+00:00:48,256 --> 00:00:51,360
+You'll find the code and results in the repository.

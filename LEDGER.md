@@ -27,3 +27,11 @@ Append-only record of changes to this repository.
 - How: Generated narration from the existing demo narration with Audrey Evans's HeyGen voice clone and combined it with the video using FFmpeg. Retimed the existing scenes to the new narration, preserving the original on-screen headings. The original `docs/demo.mp4` remains unchanged.
 - Verified: 68.40 seconds, under the contest limit of 2 minutes. Full video decoded successfully; checked audio and video streams and compared frames. No additional purchase or Git LFS was used.
 - Files: docs/demo-audrey-voice.mp4, docs/demo-audrey-voice.srt, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-30 23:17 MT - Shortened narration and smooth transitions
+
+- What: Added docs/demo-audrey-voice-v2.mp4, docs/demo-audrey-voice-v2.srt, docs/demo-audrey-voice-v2.script.md.
+- Why: Audrey Evans reported that words were cut off and transitions were abrupt, and requested shorter, simpler narration.
+- How: Shortened each narration section and generated a separate HeyGen clip for each section in Audrey Evans's voice. Checked each clip with speech recognition before editing. Included every complete clip, added silence after each section, and used 0.6-second video and audio crossfades only during silence. Held the final card for 3 seconds after the last word and faded out the audio and video.
+- Verified: Duration 54.04 seconds. Full decode succeeded. Checked frames and audio at every transition and during the final 10 seconds.
+- Files: docs/demo-audrey-voice-v2.mp4, docs/demo-audrey-voice-v2.srt, docs/demo-audrey-voice-v2.script.md, CHANGELOG.md, LEDGER.md.
