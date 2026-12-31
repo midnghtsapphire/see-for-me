@@ -11,3 +11,7 @@ All notable changes to this project are recorded here.
 - Added README, Apache 2.0 LICENSE, `Library/` with hackathon rules notes, demo script and a 78-second demo video.
 
 - Fixed `scripts/setup.sh` so it no longer stops on systems where `python3 -m pip` is missing. It now skips installation when Pillow and NumPy are already present, and otherwise uses pip or uv.
+
+## 2026-12-30
+
+- Added a demo video with narration in Audrey Evans's voice (`docs/demo-audrey-voice.mp4`) and synchronized captions. The original video is unchanged.

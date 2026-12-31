@@ -1,0 +1,31 @@
+1
+00:00:00,150 --> 00:00:06,928
+See For Me helps people with low vision read labels, bills and screens. It runs QVAC VisionPsy2 locally.
+
+2
+00:00:07,670 --> 00:00:13,851
+This washer screen has small grey text on a dark background. For someone with low vision, it is almost invisible.
+
+3
+00:00:14,590 --> 00:00:22,094
+See For Me checks the photo, asks VisionPsy2 to read it, and shows the answer in large black text on white, and reads it aloud.
+
+4
+00:00:22,830 --> 00:00:30,647
+You can also ask a question. How many minutes are left, and is the door locked? The answer: 47 minutes, and the door is locked.
+
+5
+00:00:31,390 --> 00:00:36,675
+On a clear pharmacy label, VisionPsy2 reads every line correctly, with no warnings.
+
+6
+00:00:37,430 --> 00:00:49,809
+This bill is blurry and cut off at the right edge. VisionPsy2 read the visible text, but did not notice the cut off line. See For Me saw letters running off the edge, and warned that some text may be missing.
+
+7
+00:00:50,550 --> 00:01:04,084
+This nutrition label is too small and blurred to read. VisionPsy2 still wrote a confident label with invented numbers. See For Me re read an enhanced copy, saw that the two readings disagree, and warned the reader to check it.
+
+8
+00:01:04,830 --> 00:01:07,811
+Code, setup and all results are in the repository.

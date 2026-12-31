@@ -18,3 +18,12 @@ Append-only record of changes to this repository.
 - Why: A fresh clone test ran `./scripts/setup.sh`; the llama.cpp binaries and VisionPsy2 GGUF files downloaded, but the script ended with "No module named pip" on this machine, where Python has no pip module.
 - How: If Pillow and NumPy already import, the step is skipped. Otherwise it uses `python3 -m pip` if available, then `uv`, and otherwise prints an install hint.
 - Checks: Re-ran `./scripts/setup.sh` in the fresh clone; it finished and printed the setup-done message. The agent then read `examples/03_blurry_cropped_bill.png` and warned that text runs off the edge. Unit tests: 6 passed.
+
+## 2026-12-30 - Add demo video narrated by Audrey Evans
+
+- Time: 2026-12-30 22:39 MT.
+- What: Added `docs/demo-audrey-voice.mp4` and `docs/demo-audrey-voice.srt`.
+- Why: Audrey Evans requested narration using her own voice on HeyGen.
+- How: Generated narration from the existing demo narration with Audrey Evans's HeyGen voice clone and combined it with the video using FFmpeg. Retimed the existing scenes to the new narration, preserving the original on-screen headings. The original `docs/demo.mp4` remains unchanged.
+- Verified: 68.40 seconds, under the contest limit of 2 minutes. Full video decoded successfully; checked audio and video streams and compared frames. No additional purchase or Git LFS was used.
+- Files: docs/demo-audrey-voice.mp4, docs/demo-audrey-voice.srt, CHANGELOG.md, LEDGER.md.
