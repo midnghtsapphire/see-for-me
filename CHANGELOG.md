@@ -27,3 +27,7 @@ All notable changes to this project are recorded here.
 ## 2026-12-31 (demo video v4)
 
 - Added docs/demo-audrey-voice-v4.mp4. It keeps the v3 narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The ending card "Thanks for watching" stays fully visible for about 3 seconds after the last spoken line, then fades. Earlier videos are unchanged.
+
+## 2026-12-31 (demo video v5)
+
+- Added docs/demo-audrey-voice-v5.mp4. It shows Audrey Evans on camera with her HeyGen look "Audrey podcasting - slim, healthy teeth", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The narration stays in her voice clone. Section joins are tightened to short gaps with 40 ms audio crossfades and short visual dissolves, and the captions and visuals follow the shorter timing. The ending card, including "Thanks for watching", stays fully visible for more than 3 seconds before the fade. Earlier videos are unchanged.
