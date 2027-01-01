@@ -43,3 +43,11 @@ Append-only record of changes to this repository.
 - How: Used one HeyGen avatar video of her digital twin, lip-synced to the previous version's narration audio, with an energetic gesture setting. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the demo. Added a music bed with impact hits at the silent section changes, and kept the previous narration, timing and crossfades unchanged. Extended the ending so it holds for 3 seconds after the last word before the fade.
 - Verified: Full decode succeeded. Speech recognition of the final audio matched the script. The last word ends near 50.8 seconds, the hold lasts about 3.2 seconds, and the fade follows.
 - Files: docs/demo-audrey-voice-v3.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 17:22 MT - Demo video v4
+
+- What: Added docs/demo-audrey-voice-v4.mp4 (54.80 seconds, 1920x1080).
+- Why: Audrey Evans chose her original HeyGen look "Audrey with pastel hair podcasting" as the presenter.
+- How: Generated one HeyGen video of that original photo look, lip-synced to the v3 narration audio in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
+- Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition matched the v3 narration, ending near 50.8 seconds. The closing card "Thanks for watching" stays visible until about 54.0 seconds, then fades.
+- Files: docs/demo-audrey-voice-v4.mp4, CHANGELOG.md, LEDGER.md.

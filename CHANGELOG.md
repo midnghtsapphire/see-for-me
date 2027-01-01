@@ -23,3 +23,7 @@ All notable changes to this project are recorded here.
 ## 2026-12-31 (demo video v3 with presenter)
 
 - Added docs/demo-audrey-voice-v3.mp4, a punchier cut of the See For Me demo. Audrey Evans appears on camera through her own HeyGen digital twin avatar, full-frame for the intro and the ending and in a picture-in-picture frame during the demo. It adds bold high-contrast titles and a music bed with impact hits at the silent section changes, and keeps the short narration in her voice from the previous version. The ending holds for 3 seconds after the last word and then fades out. Earlier videos are unchanged.
+
+## 2026-12-31 (demo video v4)
+
+- Added docs/demo-audrey-voice-v4.mp4. It keeps the v3 narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the demo. The ending card "Thanks for watching" stays fully visible for about 3 seconds after the last spoken line, then fades. Earlier videos are unchanged.
